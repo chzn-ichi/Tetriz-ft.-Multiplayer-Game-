@@ -4,7 +4,7 @@
 
 <div class="container">
 
-<h1>🎮 Tetriz ft. Multiplayer Game</h1>
+<h1>🐼 Tetriz ft. Multiplayer Game</h1>
 
 <section>
 <p>
@@ -27,7 +27,7 @@ allowing progress and rankings to persist between sessions.
 </section>
 
 <section>
-<h2>✨ Features</h2>
+<h2>🎍 Features</h2>
 <ul>
 <li>User Login & Sign-Up System</li>
 <li>Single Player Tetris Mode</li>
@@ -42,7 +42,7 @@ allowing progress and rankings to persist between sessions.
 </section>
 
 <section>
-<h2>🛠 Technologies Used</h2>
+<h2>🎍 Technologies Used</h2>
 <ul>
 <li>Python</li>
 <li>Pygame</li>
@@ -53,7 +53,7 @@ allowing progress and rankings to persist between sessions.
 </section>
 
 <section>
-<h2>⚙️ Requirements</h2>
+<h2>🎍 Requirements</h2>
 <p>Make sure the following are installed:</p>
 <ul>
 <li>Python 3.10+</li>
@@ -65,7 +65,7 @@ allowing progress and rankings to persist between sessions.
 </section>
 
 <section>
-<h2>▶️ How to Run the Project</h2>
+<h2>🐼 How to Run the Project</h2>
 
 <h3>1️⃣ Download the Project</h3>
 <p>Clone or download the repository:</p>
